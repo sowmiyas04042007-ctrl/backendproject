@@ -6,23 +6,26 @@ import jakarta.persistence.Id;
 @Entity
 public class PurchaseOrder {
     @Id
-    private int id;
+
+    private Long purchaseOrderId;
+
+    public Long getPurchaseOrderId() {
+        return purchaseOrderId;
+    }
 
    public PurchaseOrder(){
 
    }
     
-    public PurchaseOrder(int id) {
-        this.id = id;
+    public PurchaseOrder(Long purchaseOrderId) {
+        this.purchaseOrderId = purchaseOrderId;
     }
 
-    public int getId() {
-        return id;
-    }
 
-    public void setId(int id) {
-        this.id = id;
-    }
 
+    public void setPurchaseOrderId(Long purchaseOrderId) {
+        this.purchaseOrderId = purchaseOrderId;
+    }
+   
     
 }
