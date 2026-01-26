@@ -14,3 +14,4 @@
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/PurchaseOrderItemRepo.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/PurchaseOrderRepo.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/SupplierRepo.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/service/ProductService.java
