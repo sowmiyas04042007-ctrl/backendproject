@@ -1,8 +1,8 @@
 -------------------------------------------------------------------------------
 Test set: com.examly.springapp.SpringappApplicationTests
 -------------------------------------------------------------------------------
-Tests run: 80, Failures: 16, Errors: 1, Skipped: 0, Time elapsed: 5.005 s <<< FAILURE! -- in com.examly.springapp.SpringappApplicationTests
-com.examly.springapp.SpringappApplicationTests.Day10_testAddSupplier -- Time elapsed: 0.024 s <<< ERROR!
+Tests run: 80, Failures: 16, Errors: 1, Skipped: 0, Time elapsed: 7.975 s <<< FAILURE! -- in com.examly.springapp.SpringappApplicationTests
+com.examly.springapp.SpringappApplicationTests.Day10_testAddSupplier -- Time elapsed: 0.026 s <<< ERROR!
 jakarta.servlet.ServletException: Request processing failed: org.springframework.orm.jpa.JpaSystemException: Identifier of entity 'com.examly.springapp.model.Supplier' must be manually assigned before calling 'persist()'
 	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1022)
 	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
@@ -114,7 +114,7 @@ java.lang.AssertionError: Status expected:<200> but was:<204>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetSupplierById -- Time elapsed: 0.022 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetSupplierById -- Time elapsed: 0.049 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -125,7 +125,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testUpdateSupplier -- Time elapsed: 0.010 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testUpdateSupplier -- Time elapsed: 0.011 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<405>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -136,7 +136,7 @@ java.lang.AssertionError: Status expected:<200> but was:<405>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day11_testAddPurchaseOrder -- Time elapsed: 0.014 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day11_testAddPurchaseOrder -- Time elapsed: 0.013 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -147,7 +147,7 @@ java.lang.AssertionError: Status expected:<201> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day11_testGetAllPurchaseOrders -- Time elapsed: 0.008 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day11_testGetAllPurchaseOrders -- Time elapsed: 0.006 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -158,7 +158,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day11_testGetPurchaseOrderById -- Time elapsed: 0.007 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day11_testGetPurchaseOrderById -- Time elapsed: 0.006 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -169,7 +169,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day11_testUpdatePurchaseOrder -- Time elapsed: 0.007 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day11_testUpdatePurchaseOrder -- Time elapsed: 0.005 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -180,7 +180,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testAddCustomerReturn -- Time elapsed: 0.006 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testAddCustomerReturn -- Time elapsed: 0.007 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -191,7 +191,7 @@ java.lang.AssertionError: Status expected:<201> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetAllCustomerReturns -- Time elapsed: 0.037 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetAllCustomerReturns -- Time elapsed: 0.004 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -202,7 +202,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetCustomerReturnById -- Time elapsed: 0.007 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetCustomerReturnById -- Time elapsed: 0.005 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -235,7 +235,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day14_test_Exception_Directory_Exists -- Time elapsed: 0.006 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day14_test_Exception_Directory_Exists -- Time elapsed: 0.007 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -248,7 +248,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day14_test_ResourceNotFoundException_File_Exists -- Time elapsed: 0.003 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day14_test_ResourceNotFoundException_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -261,7 +261,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists -- Time elapsed: 0.004 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists -- Time elapsed: 0.052 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -274,7 +274,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists -- Time elapsed: 0.004 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists -- Time elapsed: 0.003 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
